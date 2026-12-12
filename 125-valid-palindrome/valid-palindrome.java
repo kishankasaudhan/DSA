@@ -1,6 +1,5 @@
 class Solution {
     public boolean isPalindrome(String s) {
-        // s=s.toLowerCase();
         int i = 0;
         int j = s.length()-1;
         while(i <= j){
@@ -13,7 +12,7 @@ class Solution {
             else if(Character.toLowerCase(s.charAt(i)) != Character.toLowerCase(s.charAt(j))){
                 return false;
             }
-            else {
+            else{
                 i++;
                 j--;
             }
